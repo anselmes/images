@@ -20,7 +20,7 @@ jobs:
       repository-projects: write
 
   trivy:
-    uses: anselmes/cicd/.github/workflows/trivy.yml@042c5469e6121d8aa7578e177c58e12deebff9e1 # v0.2.1
+    uses: anselmes/cicd/.github/workflows/trivy.yml@dff77c6fb5164195dbb3d2bf89bb604de45dc9e0 # v0.3.9
     permissions:
       contents: write
       id-token: write
